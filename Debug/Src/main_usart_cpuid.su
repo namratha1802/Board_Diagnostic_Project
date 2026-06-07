@@ -1,0 +1,7 @@
+../Src/main_usart_cpuid.c:34:6:set_GPIO_mode	16	static
+../Src/main_usart_cpuid.c:88:6:uart2_send_char	16	static
+../Src/main_usart_cpuid.c:94:6:uart2_send_string	16	static
+../Src/main_usart_cpuid.c:102:6:uart2_init	8	static
+../Src/main_usart_cpuid.c:124:5:get_char	4	static
+../Src/main_usart_cpuid.c:143:6:cpu_info	16	static
+../Src/main_usart_cpuid.c:157:5:main	8	static
